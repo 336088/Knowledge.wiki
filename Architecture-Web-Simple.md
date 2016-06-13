@@ -3,4 +3,4 @@
 ### 3 composants
 * Authentification
 * Service métier
-* Base de donnée
+* Base de données
